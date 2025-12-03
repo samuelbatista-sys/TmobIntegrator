@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TmobIntegrator.Domain", "TmobIntegrator.Domain\TmobIntegrator.Domain.csproj", "{541349C2-8DCA-41BC-BBC4-F877AAE92700}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TmobIntegrator.Application", "TmobIntegrator.Application\TmobIntegrator.Application.csproj", "{D9D834AC-42E8-403F-B451-4ACCCA6E8D7F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TmobIntegrator.Infrastructure", "TmobIntegrator.Infrastructure\TmobIntegrator.Infrastructure.csproj", "{65DE0DE8-5E3D-4617-B60D-C0F2ADA40784}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TmobIntegrator.Worker", "TmobIntegrator.Worker\TmobIntegrator.Worker.csproj", "{49DFA8F6-2141-4DF6-AE40-EEAECCC9FD64}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{541349C2-8DCA-41BC-BBC4-F877AAE92700}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{541349C2-8DCA-41BC-BBC4-F877AAE92700}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{541349C2-8DCA-41BC-BBC4-F877AAE92700}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{541349C2-8DCA-41BC-BBC4-F877AAE92700}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D9D834AC-42E8-403F-B451-4ACCCA6E8D7F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9D834AC-42E8-403F-B451-4ACCCA6E8D7F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9D834AC-42E8-403F-B451-4ACCCA6E8D7F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9D834AC-42E8-403F-B451-4ACCCA6E8D7F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{65DE0DE8-5E3D-4617-B60D-C0F2ADA40784}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65DE0DE8-5E3D-4617-B60D-C0F2ADA40784}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65DE0DE8-5E3D-4617-B60D-C0F2ADA40784}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65DE0DE8-5E3D-4617-B60D-C0F2ADA40784}.Release|Any CPU.Build.0 = Release|Any CPU
+		{49DFA8F6-2141-4DF6-AE40-EEAECCC9FD64}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{49DFA8F6-2141-4DF6-AE40-EEAECCC9FD64}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{49DFA8F6-2141-4DF6-AE40-EEAECCC9FD64}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{49DFA8F6-2141-4DF6-AE40-EEAECCC9FD64}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

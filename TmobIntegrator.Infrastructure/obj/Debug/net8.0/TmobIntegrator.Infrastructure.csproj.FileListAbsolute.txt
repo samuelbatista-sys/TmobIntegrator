@@ -1,0 +1,15 @@
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Infrastructure/bin/Debug/net8.0/TmobIntegrator.Infrastructure.deps.json
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Infrastructure/bin/Debug/net8.0/TmobIntegrator.Infrastructure.dll
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Infrastructure/bin/Debug/net8.0/TmobIntegrator.Infrastructure.pdb
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Infrastructure/bin/Debug/net8.0/TmobIntegrator.Domain.dll
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Infrastructure/bin/Debug/net8.0/TmobIntegrator.Domain.pdb
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Infrastructure/obj/Debug/net8.0/TmobIntegrator.Infrastructure.csproj.AssemblyReference.cache
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Infrastructure/obj/Debug/net8.0/TmobIntegrator.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Infrastructure/obj/Debug/net8.0/TmobIntegrator.Infrastructure.AssemblyInfoInputs.cache
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Infrastructure/obj/Debug/net8.0/TmobIntegrator.Infrastructure.AssemblyInfo.cs
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Infrastructure/obj/Debug/net8.0/TmobIntegrator.Infrastructure.csproj.CoreCompileInputs.cache
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Infrastructure/obj/Debug/net8.0/TmobInte.3F837BBD.Up2Date
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Infrastructure/obj/Debug/net8.0/TmobIntegrator.Infrastructure.dll
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Infrastructure/obj/Debug/net8.0/refint/TmobIntegrator.Infrastructure.dll
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Infrastructure/obj/Debug/net8.0/TmobIntegrator.Infrastructure.pdb
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Infrastructure/obj/Debug/net8.0/ref/TmobIntegrator.Infrastructure.dll

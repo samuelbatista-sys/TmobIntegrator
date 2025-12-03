@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "TmobIntegrator.Application/1.0.0": {
+        "dependencies": {
+          "TmobIntegrator.Domain": "1.0.0"
+        },
+        "runtime": {
+          "TmobIntegrator.Application.dll": {}
+        }
+      },
+      "TmobIntegrator.Domain/1.0.0": {
+        "runtime": {
+          "TmobIntegrator.Domain.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TmobIntegrator.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "TmobIntegrator.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

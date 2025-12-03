@@ -1,0 +1,11 @@
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Domain/bin/Debug/net8.0/TmobIntegrator.Domain.deps.json
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Domain/bin/Debug/net8.0/TmobIntegrator.Domain.dll
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Domain/bin/Debug/net8.0/TmobIntegrator.Domain.pdb
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Domain/obj/Debug/net8.0/TmobIntegrator.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Domain/obj/Debug/net8.0/TmobIntegrator.Domain.AssemblyInfoInputs.cache
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Domain/obj/Debug/net8.0/TmobIntegrator.Domain.AssemblyInfo.cs
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Domain/obj/Debug/net8.0/TmobIntegrator.Domain.csproj.CoreCompileInputs.cache
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Domain/obj/Debug/net8.0/TmobIntegrator.Domain.dll
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Domain/obj/Debug/net8.0/refint/TmobIntegrator.Domain.dll
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Domain/obj/Debug/net8.0/TmobIntegrator.Domain.pdb
+/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Domain/obj/Debug/net8.0/ref/TmobIntegrator.Domain.dll

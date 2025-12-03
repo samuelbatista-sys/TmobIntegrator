@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "VsperFVWx6k=",
+  "success": true,
+  "projectFilePath": "/home/samuelrbatista/TmobIntegrator/TmobIntegrator.Infrastructure/TmobIntegrator.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "/home/samuelrbatista/.nuget/packages/dapper/2.1.66/dapper.2.1.66.nupkg.sha512",
+    "/home/samuelrbatista/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "/home/samuelrbatista/.nuget/packages/microsoft.extensions.logging.abstractions/8.0.0/microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "/home/samuelrbatista/.nuget/packages/npgsql/10.0.0/npgsql.10.0.0.nupkg.sha512",
+    "/home/samuelrbatista/.nuget/packages/system.diagnostics.diagnosticsource/9.0.11/system.diagnostics.diagnosticsource.9.0.11.nupkg.sha512"
+  ],
+  "logs": []
+}
